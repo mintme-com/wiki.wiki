@@ -100,7 +100,7 @@ in a more serious way^5 , there’s no consensus or defined institutional statem
 danger for Ethereum users nor is there any mention of the effect of PoS on the egalitarian distribution
 of new ETH coins.
 
-<img align="right" width="50%" src="https://github.com/webchain-network/wiki/blob/master/Webchain_white_paper-1.png" alt="Webchain network">
+<img align="right" width="50%" src="https://github.com/webchain-network/wiki/blob/master/images/Webchain_white_paper-1.png" alt="Webchain network">
 Facing the enormous difference in block difficulty that
 the ASIC machines represent, and the fact that this
 increment is designed^6 to happen in order to face the
@@ -173,7 +173,7 @@ difficulty of the blockchain. This usually translates to high-end machines (with
 memory components) and a stable connection while they work. This approach is limitative both on the
 usual economic assets of users and the flexibility of connections they have access to.
 
-<img align="left" width="30%" src="https://github.com/webchain-network/wiki/blob/master/Webchain_white_paper-2.png" alt="Webchain network"><br>
+<img align="left" width="30%" src="https://github.com/webchain-network/wiki/blob/master/images/Webchain_white_paper-2.png" alt="Webchain network"><br>
 Webchain doesn’t require a particularly good hardware.
 As long as the device has a processor, it will count on a
 percentage of unused CPU power and deploy the web
@@ -229,7 +229,7 @@ Blocks are grouped into eras. Each era contains 100 000 blocks, so Era 1 contain
 Era 2, 100000-199999 and so on. Base reward is reduced every era by 1/250, as described in the
 following equation:
 <p align="center">
-<img width="40%" src="https://github.com/webchain-network/wiki/blob/master/Webchain_white_paper-3.png">
+<img width="40%" src="https://github.com/webchain-network/wiki/blob/master/images/Webchain_white_paper-3.png">
 </p>
 
 Where x represents the number of eras and y the base reward. Better explained, the base reward in
@@ -239,7 +239,7 @@ Era 1 is 50 WEB, in Era 2 － 49.8 WEB, Era 3 － 49.6008 WEB etc. (see the figu
 https://cryptonote.org/cns/cns008.txt [Accessed 17 April 2018].
 ```
 <p align="center">
-<img width="80%" src="https://github.com/webchain-network/wiki/blob/master/Webchain_white_paper-4.png">
+<img width="80%" src="https://github.com/webchain-network/wiki/blob/master/images/Webchain_white_paper-4.png">
 </p>
 
 # Webchain: roadmap
