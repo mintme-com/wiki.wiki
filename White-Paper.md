@@ -80,12 +80,12 @@ greater processing power and profitability level than any unspecialized hardware
 monopoly in the blockchain production.
 
 (^1) Crypto Currency News. 2018. Coincheck | The Japanese Exchange Drops Monero, Dash, & Zcash. [ONLINE]
-Available at: https://cryptocurrencynews.com/daily-news/exchanges/coincheck-drops. [Accessed 28 April 2018].
+Available at: https://cryptocurrencynews.com/daily-news/exchanges/coincheck-drops/. [Accessed 28 April 2018].
 CCN. 2018. Japan Wants Cryptocurrency Exchanges to De-List Anonymous Altcoins: Report. [ONLINE]
 Available at: https://www.ccn.com/japan-is-pressuring-cryptocurrency-exchanges-to-de-list-anonymous-altcoins-
-report. [Accessed 06 May 2018].
+report/. [Accessed 06 May 2018].
 (^2) CoinDesk. 2018. Bitmain Confirms Release of First Ethereum ASIC Miners - CoinDesk. [ONLINE] Available at:
-https://www.coindesk.com/bitmain-confirms-release-first-ever-ethereum-asic-miners. [Accessed 10 April 2018].
+https://www.coindesk.com/bitmain-confirms-release-first-ever-ethereum-asic-miners/. [Accessed 10 April 2018].
 Cointelegraph. 2018. Bitmain Announces New Monero-Mining Antminer X3, Crypto’€™s Devs Say Will € ̃Not Work€™. [ONLINE]
 Available at: https://cointelegraph.com/news/bitmain-announces-new-monero-mining-antminer-x3-cryptos-devs-say-will-not-work.
 [Accessed 10 April 2018].
@@ -129,9 +129,9 @@ seems to be the most appropriate strategy for social legitimation and institutio
 it’s decided to perform completely anonymous transactions, any possible audit will be forbidden,
 
 (^3) CCN. 2018. Vitalik Buterin Advises Against Declaring War on Ethash ASIC Miners. [ONLINE] Available at: https://www.ccn.com/vitalik-
-advises-against-declaring-war-on-ethash-asic-miners. [Accessed 10 April 2018].
+advises-against-declaring-war-on-ethash-asic-miners/. [Accessed 10 April 2018].
 (^4) Ethereum Blog. 2018. Introducing Casper "the Friendly Ghost" - Ethereum Blog. [ONLINE] Available at:
-https://blog.ethereum.org/2015/08/01/introducing-casper-friendly-ghost. [Accessed 24 April 2018].
+https://blog.ethereum.org/2015/08/01/introducing-casper-friendly-ghost/. [Accessed 24 April 2018].
 (^5) GitHub. 2018. EIP: Modify block mining to be ASIC resistant. · Issue #958 · ethereum/EIPs · GitHub. [ONLINE] Available at:
 https://github.com/ethereum/EIPs/issues/958. [Accessed 10 April 2018].
 (^6) “To compensate the increasing hardware speed and varying interest in running nodes over time,
@@ -182,7 +182,7 @@ computer, smartphones, or even those connecting with
 IoT.
 ```
 (^7) reddit. 2018. So not a single word about The Bitmain Asics? : EthereumClassic. [ONLINE] Available at:
-https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics.
+https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics/.
 [Accessed 13 April 2018].
 
 
@@ -198,15 +198,14 @@ branches and request for merges into the main repository.
 ```
 # The protocol:
 
-Name: Webchain
-Consensus Mechanism: Modified CryptoNightV
-egalitarian PoW
-Base Reward: 50 WEB
-Era length: 100 000 blocks (~2 weeks)
-Block time: 10 seconds
-Smart Contract standard : ERC-20, ERC-
-Locked Premine: 350 000 000 WEB (20%)
-Max supply: 1 600 000 000 ~ 1 750 000 000 WEB
+<b>Name:</b> Webchain  
+<b>Consensus Mechanism:</b> Modified CryptoNightV egalitarian PoW  
+<b>Base Reward:</b> 50 WEB  
+<b>Era length:</b> 100 000 blocks (~2 weeks)  
+<b>Block time:</b> 10 seconds  
+<b>Smart Contract standard :</b> ERC-20, ERC-  
+<b>Locked Premine:</b> 350 000 000 WEB (20%)  
+<b>Max supply:</b> 1 600 000 000 ~ 1 750 000 000 WEB  
 
 ```
 CryptoNight^8 is referred to as:
@@ -250,30 +249,35 @@ considering both the particular objectives of the project and ETC changes and up
 - Webchain explorer development
 - Miner for Webchain
 - Webchain network development
+
 2018 - 3rd Quarter:
+
 - Include Webchain on JavaScript mining services
 - GUI wallet
 - Sidechain prototype
     - Webchain mobile wallet
+
 2018 - 4th Quarter / 1st Quarter 2019
+
 - Supporting developers to build DApps on top of Webchain
 - IPFS
 - Compatibility with different blockchains
 - Improvements to mitigate differences between local and web mining
+
 More features to come:
 
-# - Sharding the Webchain network
+- Sharding the Webchain network
 
 
 # References
 
 CCN. 2018. Japan Wants Cryptocurrency Exchanges to De-List Anonymous Altcoins: Report. [ONLINE]
 Available at: https://www.ccn.com/japan-is-pressuring-cryptocurrency-exchanges-to-de-list-anonymous-
-altcoins-report. [Accessed 06 May 2018].
+altcoins-report/. [Accessed 06 May 2018].
 
 CoinDesk. 2018. Bitmain Confirms Release of First Ethereum ASIC Miners - CoinDesk. [ONLINE] Available
 at:
-https://www.coindesk.com/bitmain-confirms-release-first-ever-ethereum-asic-miners. [Accessed 10 April
+https://www.coindesk.com/bitmain-confirms-release-first-ever-ethereum-asic-miners/. [Accessed 10 April
 2018].
 
 Cointelegraph. 2018. Bitmain Announces New Monero- _Mining Antminer X3, Crypto’_ €™s Devs Say Will € ̃Not
@@ -282,7 +286,7 @@ https://cointelegraph.com/news/bitmain-announces-new-monero-mining-antminer-x3-c
 work. [Accessed 10 April 2018].
 
 Cryptocurrency News. 2018. Coincheck | The Japanese Exchange Drops Monero, Dash, & Zcash. [ONLINE]
-Available at: https://cryptocurrencynews.com/daily-news/exchanges/coincheck-drops. [Accessed 28 April
+Available at: https://cryptocurrencynews.com/daily-news/exchanges/coincheck-drops/. [Accessed 28 April
 2018].
 
 CryptoNight Hash Function. 2018. CRYPTONOTE STANDARD 008. [ONLINE] Available at:
@@ -295,7 +299,7 @@ CRYPTONOTE STANDARD 008 CryptoNote. Available at:
 https://cryptonote.org/cns/cns008.txt [Accessed April 10, 2018].
 
 Ethereum Blog. 2018. Introducing Casper "the Friendly Ghost" - Ethereum Blog. [ONLINE] Available at:
-https://blog.ethereum.org/2015/08/01/introducing-casper-friendly-ghost. [Accessed 24 April 2018].
+https://blog.ethereum.org/2015/08/01/introducing-casper-friendly-ghost/. [Accessed 24 April 2018].
 
 GitHub. 2018. EIP: Modify block mining to be ASIC resistant. · Issue #958 · ethereum/EIPs · GitHub. [ONLINE]
 Available at: https://github.com/ethereum/EIPs/issues/958. [Accessed 10 April 2018].
@@ -305,7 +309,8 @@ Nakamoto, Satoshi (2009), [Bitcoin: A Peer-to-Peer Electronic Cash System. Avail
 https://bitcoin.org/bitcoin.pdf [Accessed March 29, 2018].
 
 reddit. 2018. So not a single word about The Bitmain Asics? : EthereumClassic. [ONLINE] Available at:
-https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics
+https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics/
 
 . [Accessed 13 April 2018].
+
 
