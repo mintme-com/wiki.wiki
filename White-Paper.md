@@ -100,6 +100,7 @@ in a more serious way^5 , there’s no consensus or defined institutional statem
 danger for Ethereum users nor is there any mention of the effect of PoS on the egalitarian distribution
 of new ETH coins.
 
+<img align="right" width="50%" src="https://github.com/webchain-network/wiki/blob/master/Webchain_white_paper-1.png" alt="Webchain network">
 Facing the enormous difference in block difficulty that
 the ASIC machines represent, and the fact that this
 increment is designed^6 to happen in order to face the
@@ -172,30 +173,31 @@ difficulty of the blockchain. This usually translates to high-end machines (with
 memory components) and a stable connection while they work. This approach is limitative both on the
 usual economic assets of users and the flexibility of connections they have access to.
 
-```
+<img align="left" width="30%" src="https://github.com/webchain-network/wiki/blob/master/Webchain_white_paper-2.png" alt="Webchain network"><br>
 Webchain doesn’t require a particularly good hardware.
 As long as the device has a processor, it will count on a
 percentage of unused CPU power and deploy the web
 miner, which is executed asynchronously. This allows
 users to mine from a good set of devices like a desktop
 computer, smartphones, or even those connecting with
-IoT.
+IoT.  
+<br><br>
+
 ```
 (^7) reddit. 2018. So not a single word about The Bitmain Asics? : EthereumClassic. [ONLINE] Available at:
 https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics/.
 [Accessed 13 April 2018].
-
-
 ```
+
+
 Besides the possibility of mining coins from almost every internet-connected device, Webchain is
 botnet unfriendly, as all transactions made on it are public and trackable, a condition that also
 guarantees that no illicit activities could find a hideout here.
-```
-```
+
 Webchain is a public project managed by a group of developers and admins with the support of its
 community. The project is available at https://github.com/webchain-network, where people can pull
 branches and request for merges into the main repository.
-```
+
 # The protocol:
 
 <b>Name:</b> Webchain  
@@ -207,33 +209,38 @@ branches and request for merges into the main repository.
 <b>Locked Premine:</b> 350 000 000 WEB (20%)  
 <b>Max supply:</b> 1 600 000 000 ~ 1 750 000 000 WEB  
 
-```
+
 CryptoNight^8 is referred to as:
-```
-```
-“a memory-hard hash function. It is designed to be inefficiently computable on GPU, FPGA and ASIC
+
+
+> “a memory-hard hash function. It is designed to be inefficiently computable on GPU, FPGA and ASIC
 architectures. The CryptoNight algorithm's first step is initializing large scratchpad with pseudo-random
 data. The next step is numerous read/write operations at pseudo-random addresses contained in the
 scratchpad. The final step is hashing the entire scratchpad to produce the resulting value.” CryptoNight
 Hash Function (2018). P
-```
-```
+
+
 In order to keep an egalitarian distribution of work, Webchain will be continuously tweaking the
 hashing algorithm; preventing exploitation with ASIC machines, as nobody will design an ASIC
 knowing that it will be useless almost instantly after being implemented.
-```
-```
+
+
 Blocks are grouped into eras. Each era contains 100 000 blocks, so Era 1 contains blocks 0-99999;
 Era 2, 100000-199999 and so on. Base reward is reduced every era by 1/250, as described in the
 following equation:
-```
-```
+<p align="center">
+<img width="40%" src="https://github.com/webchain-network/wiki/blob/master/Webchain_white_paper-3.png">
+</p>
+
 Where x represents the number of eras and y the base reward. Better explained, the base reward in
 Era 1 is 50 WEB, in Era 2 － 49.8 WEB, Era 3 － 49.6008 WEB etc. (see the figure below).
 ```
 (^8) CryptoNight Hash Function. 2018. CRYPTONOTE STANDARD 008. [ONLINE] Available at:
 https://cryptonote.org/cns/cns008.txt [Accessed 17 April 2018].
-
+```
+<p align="center">
+<img width="80%" src="https://github.com/webchain-network/wiki/blob/master/Webchain_white_paper-4.png">
+</p>
 
 # Webchain: roadmap
 
