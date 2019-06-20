@@ -60,7 +60,7 @@ ledgers for financial transactions.
 # The current panorama:
 
 The possibility of mining cryptocurrencies via websites emerged along with the creation of
-CryptoNight, algorithm designed to make CPU and GPU mining similarly efficient while completely
+lyra2-webchain, algorithm designed to make CPU and GPU mining similarly efficient while completely
 restricting ASICs (CryptoNote Technology, 2018).
 
 To make this possible, Webchain allows the use of javascript-based browser miners which websites can
@@ -74,7 +74,7 @@ worldwide web. Through Dapps implementing the ERC20 and ERC223 standards, Webcha
 proposing a simple way to help transition the web from the current monopoly-like ecosystem to a
 decentralized future.
 
-Even with the efforts invested to avoid it, CryptoNight and other blockchain projects like Ethereum and
+Even with the efforts invested to avoid it, lyra2-webchain and other blockchain projects like Ethereum and
 Monero got machines with Application-specific Integrated Circuit (ASIC) chips^2 , which concentrate a
 greater processing power and profitability level than any unspecialized hardware, therefore allowing a
 monopoly in the blockchain production.
@@ -159,7 +159,7 @@ deliverance are set next.
 
 The name is the resulting combination of website and blockchain, and has been created with a simple
 and profitable purpose: to secure DApps using regular CPUs and, eventually, mining scripts. In order to
-succeed at that purpose, Webchain applied a modified version of the CryptoNight hashing algorithm
+succeed at that purpose, Webchain applied a modified version of the lyra2-webchain hashing algorithm
 and built its own upon the ETC protocol, following ERC20 and ERC223 standards.
 
 Webchain conceives the community of website users as the processing grid for applications. The
@@ -201,23 +201,13 @@ branches and request for merges into the main repository.
 # The protocol:
 
 <b>Name:</b> Webchain  
-<b>Consensus Mechanism:</b> Modified CryptoNightV egalitarian PoW  
+<b>Consensus Mechanism:</b> lyra2-webchain egalitarian PoW  
 <b>Base Reward:</b> 50 WEB  
 <b>Era length:</b> 100 000 blocks (~2 weeks)  
 <b>Block time:</b> 10 seconds  
 <b>Smart Contract standard :</b> ERC-20, ERC-  
 <b>Locked Premine:</b> 350 000 000 WEB (20%)  
 <b>Max supply:</b> 1 600 000 000 ~ 1 750 000 000 WEB  
-
-
-CryptoNight^8 is referred to as:
-
-
-> “a memory-hard hash function. It is designed to be inefficiently computable on GPU, FPGA and ASIC
-architectures. The CryptoNight algorithm's first step is initializing large scratchpad with pseudo-random
-data. The next step is numerous read/write operations at pseudo-random addresses contained in the
-scratchpad. The final step is hashing the entire scratchpad to produce the resulting value.” CryptoNight
-Hash Function (2018). P
 
 
 In order to keep an egalitarian distribution of work, Webchain will be continuously tweaking the
@@ -235,8 +225,6 @@ following equation:
 Where x represents the number of eras and y the base reward. Better explained, the base reward in
 Era 1 is 50 WEB, in Era 2 － 49.8 WEB, Era 3 － 49.6008 WEB etc. (see the figure below).
 ```
-(^8) CryptoNight Hash Function. 2018. CRYPTONOTE STANDARD 008. [ONLINE] Available at:
-https://cryptonote.org/cns/cns008.txt [Accessed 17 April 2018].
 ```
 <p align="center">
 <img width="80%" src="https://github.com/webchain-network/wiki/blob/master/images/Webchain_white_paper-4.png">
@@ -296,9 +284,6 @@ Cryptocurrency News. 2018. Coincheck | The Japanese Exchange Drops Monero, Dash,
 Available at: https://cryptocurrencynews.com/daily-news/exchanges/coincheck-drops/. [Accessed 28 April
 2018].
 
-CryptoNight Hash Function. 2018. CRYPTONOTE STANDARD 008. [ONLINE] Available at:
-https://cryptonote.org/cns/cns008.txt [Accessed 17 April 2018].
-
 CryptoNote Technology. 2018. CryptoNote Technology. [ONLINE] Available at: https://cryptonote.org/inside.
 [Accessed 26 April 2018].
 
@@ -316,8 +301,6 @@ Nakamoto, Satoshi (2009), [Bitcoin: A Peer-to-Peer Electronic Cash System. Avail
 https://bitcoin.org/bitcoin.pdf [Accessed March 29, 2018].
 
 reddit. 2018. So not a single word about The Bitmain Asics? : EthereumClassic. [ONLINE] Available at:
-https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics/
-
-. [Accessed 13 April 2018].
+https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics/ [Accessed 13 April 2018].
 
 
