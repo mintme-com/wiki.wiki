@@ -293,7 +293,7 @@ GitHub. 2018. EIP: Modify block mining to be ASIC resistant. · Issue #958 · et
 Available at: https://github.com/ethereum/EIPs/issues/958. [Accessed 10 April 2018].
 Kuhn, T.S., 1996. The Structure of Scientific Revolutions
 
-Nakamoto, Satoshi (2009), [Bitcoin: A Peer-to-Peer Electronic Cash System. Available at: https://bitcoin.org/bitcoin.pdf  [Accessed March 29, 2018].
+Nakamoto, Satoshi (2009), [Bitcoin: A Peer-to-Peer Electronic Cash System. Available at: [https://bitcoin.org/bitcoin.pdf ](https://bitcoin.org/bitcoin.pdf )  [Accessed March 29, 2018].
 
 reddit. 2018. So not a single word about The Bitmain Asics? : EthereumClassic. [ONLINE] Available at:
 https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics/ [Accessed 13 April 2018].
