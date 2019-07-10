@@ -82,8 +82,7 @@ monopoly in the blockchain production.
 (^1) Crypto Currency News. 2018. Coincheck | The Japanese Exchange Drops Monero, Dash, & Zcash. [ONLINE]
 Available at: https://cryptocurrencynews.com/daily-news/exchanges/coincheck-drops/. [Accessed 28 April 2018].
 CCN. 2018. Japan Wants Cryptocurrency Exchanges to De-List Anonymous Altcoins: Report. [ONLINE]
-Available at: https://www.ccn.com/japan-is-pressuring-cryptocurrency-exchanges-to-de-list-anonymous-altcoins-
-report/. [Accessed 06 May 2018].
+Available at: https://www.ccn.com/japan-is-pressuring-cryptocurrency-exchanges-to-de-list-anonymous-altcoins-report/. [Accessed 06 May 2018].
 (^2) CoinDesk. 2018. Bitmain Confirms Release of First Ethereum ASIC Miners - CoinDesk. [ONLINE] Available at:
 https://www.coindesk.com/bitmain-confirms-release-first-ever-ethereum-asic-miners/. [Accessed 10 April 2018].
 Cointelegraph. 2018. Bitmain Announces New Monero-Mining Antminer X3, Crypto’€™s Devs Say Will € ̃Not Work€™. [ONLINE]
@@ -129,8 +128,7 @@ Considering that blockchains are increasing in popularity and acceptance, to cho
 seems to be the most appropriate strategy for social legitimation and institutional legality. If instead,
 it’s decided to perform completely anonymous transactions, any possible audit will be forbidden,
 
-(^3) CCN. 2018. Vitalik Buterin Advises Against Declaring War on Ethash ASIC Miners. [ONLINE] Available at: https://www.ccn.com/vitalik-
-advises-against-declaring-war-on-ethash-asic-miners/. [Accessed 10 April 2018].
+(^3) CCN. 2018. Vitalik Buterin Advises Against Declaring War on Ethash ASIC Miners. [ONLINE] Available at: https://www.ccn.com/vitalik-advises-against-declaring-war-on-ethash-asic-miners/. [Accessed 10 April 2018].
 (^4) Ethereum Blog. 2018. Introducing Casper "the Friendly Ghost" - Ethereum Blog. [ONLINE] Available at:
 https://blog.ethereum.org/2015/08/01/introducing-casper-friendly-ghost/. [Accessed 24 April 2018].
 (^5) GitHub. 2018. EIP: Modify block mining to be ASIC resistant. · Issue #958 · ethereum/EIPs · GitHub. [ONLINE] Available at:
@@ -267,8 +265,7 @@ More features to come:
 # References
 
 CCN. 2018. Japan Wants Cryptocurrency Exchanges to De-List Anonymous Altcoins: Report. [ONLINE]
-Available at: https://www.ccn.com/japan-is-pressuring-cryptocurrency-exchanges-to-de-list-anonymous-
-altcoins-report/. [Accessed 06 May 2018].
+Available at: https://www.ccn.com/japan-is-pressuring-cryptocurrency-exchanges-to-de-list-anonymous-altcoins-report/. [Accessed 06 May 2018].
 
 CoinDesk. 2018. Bitmain Confirms Release of First Ethereum ASIC Miners - CoinDesk. [ONLINE] Available
 at:
@@ -296,8 +293,7 @@ GitHub. 2018. EIP: Modify block mining to be ASIC resistant. · Issue #958 · et
 Available at: https://github.com/ethereum/EIPs/issues/958. [Accessed 10 April 2018].
 Kuhn, T.S., 1996. The Structure of Scientific Revolutions
 
-Nakamoto, Satoshi (2009), [Bitcoin: A Peer-to-Peer Electronic Cash System. Available at:
-https://bitcoin.org/bitcoin.pdf [Accessed March 29, 2018].
+Nakamoto, Satoshi (2009), [Bitcoin: A Peer-to-Peer Electronic Cash System. Available at: https://bitcoin.org/bitcoin.pdf  [Accessed March 29, 2018].
 
 reddit. 2018. So not a single word about The Bitmain Asics? : EthereumClassic. [ONLINE] Available at:
 https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics/ [Accessed 13 April 2018].
