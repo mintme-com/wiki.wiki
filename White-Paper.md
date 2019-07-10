@@ -277,8 +277,7 @@ https://www.coindesk.com/bitmain-confirms-release-first-ever-ethereum-asic-miner
 
 Cointelegraph. 2018. Bitmain Announces New Monero- _Mining Antminer X3, Crypto’_ €™s Devs Say Will € ̃Not
 Work€™. [ONLINE] Available at:
-https://cointelegraph.com/news/bitmain-announces-new-monero-mining-antminer-x3-cryptos-devs-say-will-not-
-work. [Accessed 10 April 2018].
+https://cointelegraph.com/news/bitmain-announces-new-monero-mining-antminer-x3-cryptos-devs-say-will-not-work. [Accessed 10 April 2018].
 
 Cryptocurrency News. 2018. Coincheck | The Japanese Exchange Drops Monero, Dash, & Zcash. [ONLINE]
 Available at: https://cryptocurrencynews.com/daily-news/exchanges/coincheck-drops/. [Accessed 28 April
