@@ -221,7 +221,7 @@ following equation:
 </p>
 
 Where x represents the number of eras and y the base reward. Better explained, the base reward in
-Era 1 is 50 WEB, in Era 2 － 49.8 WEB, Era 3 － 49.6008 WEB etc. (see the figure below).
+Era 0 is 50 WEB, in Era 1 - 49.8 WEB, Era 2 - 49.6008 WEB etc. (see the figure below).
 ```
 ```
 <p align="center">
