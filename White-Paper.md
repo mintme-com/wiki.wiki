@@ -8,9 +8,9 @@ be able to participate in securing the network. Webchain is a transparent web-mi
 platform made to support Decentralized Applications (DApps), where websites can serve as a hardware-
 independent alternative to secure ERC20 & ERC223 smart contracts. We are presenting a working, fully
 functional, smart contracts enabled blockchain platform. On top of that, we feel committed to building
-tools that help attracting new projects into the cryptocurrency ecosystem. Webchain is a platform for
+tools that help in attracting new projects into the cryptocurrency ecosystem. Webchain is a platform for
 projects that base their business model on mining via websites, for those that want to remain ASIC-
-resistant (and support egalitarian coin distribution), or anyone that wants to spread new revolutionary
+resistant  (and support egalitarian coin distribution), or anyone that wants to spread new revolutionary
 ways of website monetization. Webchain, and projects built upon it, will be the first real alternatives to
 Google Adsense monopoly and will introduce a completely new way for webmasters to generate
 revenues.
@@ -34,13 +34,13 @@ None of the changes conceived as part of Ethereum solved or are going to solve t
 currently vulnerable to ASIC mining (or even attacks) and later, they plan to move to Proof of Stake,
 which won ́t ensure that Ethereum network remains egalitarian. In Proof of Stake, there’s no equal
 distribution since owners of many coins get rewarded the most, while those with few coins - the least. It
-starts to resemble the old banking model current world is built on.
+starts to resemble the old banking model which the current world is built on.
 
 Privacy-oriented blockchains can be an attractive environment for lawbreakers, that’s why holding
 transparent and public transactions is convenient for website-minable currencies - even when most
 privacy coin users are legit. Webchain team thinks that bitcoin's pseudo-anonymity was the solution
 from the beginning. Unnamed wallets help to prevent data theft and snooping, as it occurred in 2018
-with Facebook-Cambridge Analytica scandal. At the same time transactions shouldn’t be obfuscated
+with Facebook-Cambridge Analytica scandal. At the same time, transactions shouldn’t be obfuscated
 because transparency is very important in today’s world.
 
 
