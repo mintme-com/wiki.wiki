@@ -198,14 +198,14 @@ branches and request for merges into the main repository.
 
 # The protocol:
 
-<b>Name:</b> Webchain  
+<b>Name:</b> MintMe.com Coin  
 <b>Consensus Mechanism:</b> lyra2-webchain egalitarian PoW  
 <b>Base Reward:</b> 50 WEB  
-<b>Era length:</b> 100 000 blocks (~2 weeks)  
-<b>Block time:</b> 10 seconds  
+<b>Era length:</b> 100 000 blocks (~2.5 weeks)  
+<b>Block time:</b> 14 seconds  
 <b>Smart Contract standard :</b> ERC-20, ERC-  
-<b>Locked Premine:</b> 350 000 000 WEB (20%)  
-<b>Max supply:</b> 1 600 000 000 ~ 1 750 000 000 WEB  
+<b>Locked Premine:</b> 350 000 000 WEB  
+<b>Max supply:</b> ~ 691 000 000 WEB  
 
 
 In order to keep an egalitarian distribution of work, Webchain will be continuously tweaking the
