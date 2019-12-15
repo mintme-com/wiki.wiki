@@ -474,7 +474,6 @@ branches and request for merges into the main repository.
 <b>Era length:</b> 100 000 blocks (~2.5 weeks)  
 <b>Block time:</b> 14 seconds  
 <b>Smart Contract standard :</b> ERC-20, ERC-223  
-<b>Locked Premine:</b> 350 000 000 WEB  
 <b>Max supply:</b> ~ 691 000 000 WEB  
 
 
