@@ -4,14 +4,14 @@
 # Abstract:
 In Internet of Things era, why limit mining only to PCs with installed specialized software? Every device
 with spare resources (including PCs, smartphones and IoT devices), as long as the owner agrees, should
-be able to participate in securing the network. Webchain is a transparent web-mineable blockchain
+be able to participate in securing the network. MintMe.com Coin is a transparent web-mineable blockchain
 platform made to support Decentralized Applications (DApps), where websites can serve as a hardware-
 independent alternative to secure ERC20 & ERC223 smart contracts. We are presenting a working, fully
 functional, smart contracts enabled blockchain platform. On top of that, we feel committed to building
-tools that help in attracting new projects into the cryptocurrency ecosystem. Webchain is a platform for
+tools that help in attracting new projects into the cryptocurrency ecosystem. MintMe.com Coin is a platform for
 projects that base their business model on mining via websites, for those that want to remain ASIC-
 resistant  (and support egalitarian coin distribution), or anyone that wants to spread new revolutionary
-ways of website monetization. Webchain, and projects built upon it, will be the first real alternatives to
+ways of website monetization. MintMe.com Coin, and projects built upon it, will be the first real alternatives to
 Google Adsense monopoly and will introduce a completely new way for webmasters to generate
 revenues.
 
@@ -38,7 +38,7 @@ starts to resemble the old banking model which the current world is built on.
 
 Privacy-oriented blockchains can be an attractive environment for lawbreakers, that’s why holding
 transparent and public transactions is convenient for website-minable currencies - even when most
-privacy coin users are legit. Webchain team thinks that bitcoin's pseudo-anonymity was the solution
+privacy coin users are legit. MintMe Coin team thinks that bitcoin's pseudo-anonymity was the solution
 from the beginning. Unnamed wallets help to prevent data theft and snooping, as it occurred in 2018
 with Facebook-Cambridge Analytica scandal. At the same time, transactions shouldn’t be obfuscated
 because transparency is very important in today’s world.
@@ -63,14 +63,14 @@ The possibility of mining cryptocurrencies via websites emerged along with the c
 lyra2-webchain, algorithm designed to make CPU and GPU mining similarly efficient while completely
 restricting ASICs (CryptoNote Technology, 2018).
 
-To make this possible, Webchain allows the use of javascript-based browser miners which websites can
+To make this possible, MintMe Coin allows the use of javascript-based browser miners which websites can
 host to generate hashes on a visitor's machine. Even when there are several blockchains where these
 scripts can be used, none of them are platforms that allow users to create their own decentralized
 applications (DApps).
 
 The current Dapp market is still young, with a huge potential to grow and disrupt the aging centralized
 Internet ecosystem that created giants like Google and Amazon and gave them huge control over the
-worldwide web. Through Dapps implementing the ERC20 and ERC223 standards, Webchain is
+worldwide web. Through Dapps implementing the ERC20 and ERC223 standards, MintMe Coin is
 proposing a simple way to help transition the web from the current monopoly-like ecosystem to a
 decentralized future.
 
@@ -150,20 +150,20 @@ developers responsible for allowing these kind of miners. Ethereum Classic team,
 affected by ETH ASICs, hasn’t pronounced^7 about these actions, thus reinforcing the worries of the
 community.
 
-This is the scenario from which Webchain assembles the requirements to be met. The conditions for its
+This is the scenario from which MintMe Coin assembles the requirements to be met. The conditions for its
 deliverance are set next.
 
-# Webchain network:
+# MintMe Coin:
 
 The name is the resulting combination of website and blockchain, and has been created with a simple
 and profitable purpose: to secure DApps using regular CPUs and, eventually, mining scripts. In order to
-succeed at that purpose, Webchain applied a modified version of the lyra2-webchain hashing algorithm
+succeed at that purpose, MintMe Coin applied a modified version of the lyra2-webchain hashing algorithm
 and built its own upon the ETC protocol, following ERC20 and ERC223 standards.
 
-Webchain conceives the community of website users as the processing grid for applications. The
+MintMe Coin conceives the community of website users as the processing grid for applications. The
 protocol is constantly being revised in order to avoid exploitation with ASIC, thus keeping well-
 balanced block difficulty and device performance. There are over 1.5 billion websites, which are
-delivering millions of services every second; through Webchain each of those sites could be securing
+delivering millions of services every second; through MintMe Coin each of those sites could be securing
 DApps.
 
 One of the main limitations for any person willing to mine is to own hardware according to the block
@@ -172,7 +172,7 @@ memory components) and a stable connection while they work. This approach is lim
 usual economic assets of users and the flexibility of connections they have access to.
 
 <img align="left" width="30%" src="https://github.com/webchain-network/wiki/blob/master/images/Webchain_white_paper-2.png" alt="Webchain network"><br>
-Webchain doesn’t require a particularly good hardware.
+MintMe Coin doesn’t require a particularly good hardware.
 As long as the device has a processor, it will count on a
 percentage of unused CPU power and deploy the web
 miner, which is executed asynchronously. This allows
@@ -188,11 +188,11 @@ https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_ab
 ```
 
 
-Besides the possibility of mining coins from almost every internet-connected device, Webchain is
+Besides the possibility of mining coins from almost every internet-connected device, MintMe Coin is
 botnet unfriendly, as all transactions made on it are public and trackable, a condition that also
 guarantees that no illicit activities could find a hideout here.
 
-Webchain is a public project managed by a group of developers and admins with the support of its
+MintMe Coin is a public project managed by a group of developers and admins with the support of its
 community. The project is available at https://github.com/webchain-network, where people can pull
 branches and request for merges into the main repository.
 
@@ -203,12 +203,12 @@ branches and request for merges into the main repository.
 <b>Base Reward:</b> 50 WEB  
 <b>Era length:</b> 100 000 blocks (~2.5 weeks)  
 <b>Block time:</b> 14 seconds  
-<b>Smart Contract standard :</b> ERC-20, ERC-  
+<b>Smart Contract standard :</b> ERC-20, ERC-223  
 <b>Locked Premine:</b> 350 000 000 WEB  
 <b>Max supply:</b> ~ 691 000 000 WEB  
 
 
-In order to keep an egalitarian distribution of work, Webchain will be continuously tweaking the
+In order to keep an egalitarian distribution of work, MintMe Coin will be continuously tweaking the
 hashing algorithm; preventing exploitation with ASIC machines, as nobody will design an ASIC
 knowing that it will be useless almost instantly after being implemented.
 
@@ -228,39 +228,9 @@ Era 0 is 50 WEB, in Era 1 - 49.8 WEB, Era 2 - 49.6008 WEB etc. (see the figure b
 <img width="80%" src="https://github.com/webchain-network/wiki/blob/master/images/Webchain_white_paper-4.png">
 </p>
 
-# Webchain: roadmap
+# MintMe Coin: roadmap
 
-This project is thought to be a product under constant development, open to the community and
-considering both the particular objectives of the project and ETC changes and updates:
-
-2018 - 2nd Quarter:
-
-- GitHub integration
-- Social Media campaign
-- Announcement Thread on Bitcointalk.org
-- Webchain pool development
-- Webchain explorer development
-- Miner for Webchain
-- Webchain network development
-
-2018 - 3rd Quarter:
-
-- Include Webchain on JavaScript mining services
-- GUI wallet
-- Sidechain prototype
-    - Webchain mobile wallet
-
-2018 - 4th Quarter / 1st Quarter 2019
-
-- Supporting developers to build DApps on top of Webchain
-- IPFS
-- Compatibility with different blockchains
-- Improvements to mitigate differences between local and web mining
-
-More features to come:
-
-- Sharding the Webchain network
-
+Roadmap available at https://mintme.com/coin/.
 
 # References
 
