@@ -1,4 +1,4 @@
-# WEBCHAIN: 
+# MintMe.com Coin: 
 ## A Blockchain for DApps, Secured via Websites
 
 # Abstract:
