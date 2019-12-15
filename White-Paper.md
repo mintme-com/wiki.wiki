@@ -8,8 +8,7 @@ be able to participate in securing the network. MintMe.com Coin is a transparent
 platform made to support Decentralized Applications (DApps), where websites can serve as a hardware-
 independent alternative to secure ERC20 & ERC223 smart contracts. We are presenting a working, fully
 functional, smart contracts enabled blockchain
-# MintMe Coin: 
-## A Blockchain for DApps, Secured via Websites
+# MintMe Coin: ## A Blockchain for DApps, Secured via Websites
 
 # Abstract:
 In Internet of Things era, why limit mining only to PCs with installed specialized software? Every device
