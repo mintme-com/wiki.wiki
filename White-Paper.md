@@ -154,10 +154,8 @@ deliverance are set next.
 
 # MintMe Coin:
 
-The name is the resulting combination of website and blockchain, and has been created with a simple
-and profitable purpose: to secure DApps using regular CPUs and, eventually, mining scripts. In order to
-succeed at that purpose, MintMe Coin applied a modified version of the lyra2-webchain hashing algorithm
-and built its own upon the ETC protocol, following ERC20 and ERC223 standards.
+It has been created with a clear purpose: to secure DApps using normal and low-end CPUs. In order 
+to succeed at that purpose, MintMe Coin applied a custom made version of the lyra2 hashing algorithm.
 
 MintMe Coin conceives the community of website users as the processing grid for applications. The
 protocol is constantly being revised in order to avoid exploitation with ASIC, thus keeping well-
