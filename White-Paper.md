@@ -201,7 +201,7 @@ branches and request for merges into the main repository.
 <b>Era length:</b> 100 000 blocks (~2.5 weeks)  
 <b>Block time:</b> 10 seconds  
 <b>Smart Contract standard :</b> ERC-20, ERC-223  
-<b>Max supply:</b> ~691 000 000 MINTME  
+<b>Max supply:</b> ~564 000 000 MINTME
 
 In order to keep an egalitarian distribution of work, MintMe Coin will be continuously tweaking the
 hashing algorithm; preventing exploitation with ASIC machines, as nobody will design an ASIC
