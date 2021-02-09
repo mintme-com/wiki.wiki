@@ -127,12 +127,12 @@ Considering that blockchains are increasing in popularity and acceptance, to cho
 seems to be the most appropriate strategy for social legitimation and institutional legality. If instead,
 it’s decided to perform completely anonymous transactions, any possible audit will be forbidden,
 
-(^3) CCN. 2018. Vitalik Buterin Advises Against Declaring War on Ethash ASIC Miners. [ONLINE] Available at: https://www.ccn.com/vitalik-advises-against-declaring-war-on-ethash-asic-miners/. [Accessed 10 April 2018].
-(^4) Ethereum Blog. 2018. Introducing Casper "the Friendly Ghost" - Ethereum Blog. [ONLINE] Available at:
+
+(^3) Ethereum Blog. 2018. Introducing Casper "the Friendly Ghost" - Ethereum Blog. [ONLINE] Available at:
 https://blog.ethereum.org/2015/08/01/introducing-casper-friendly-ghost/. [Accessed 24 April 2018].
-(^5) GitHub. 2018. EIP: Modify block mining to be ASIC resistant. · Issue #958 · ethereum/EIPs · GitHub. [ONLINE] Available at:
+(^4) GitHub. 2018. EIP: Modify block mining to be ASIC resistant. · Issue #958 · ethereum/EIPs · GitHub. [ONLINE] Available at:
 https://github.com/ethereum/EIPs/issues/958. [Accessed 10 April 2018].
-(^6) “To compensate the increasing hardware speed and varying interest in running nodes over time,
+(^5) “To compensate the increasing hardware speed and varying interest in running nodes over time,
 the proof-of-work difficulty is determined by a moving average targeting an average number of
 blocks per hour. If they're generated too fast, the difficulty increases.”Nakamoto, Satoshi (2009). P
 
@@ -179,7 +179,7 @@ IoT.
 <br><br>
 
 ```
-(^7) reddit. 2018. So not a single word about The Bitmain Asics? : EthereumClassic. [ONLINE] Available at:
+(^6) reddit. 2018. So not a single word about The Bitmain Asics? : EthereumClassic. [ONLINE] Available at:
 https://www.reddit.com/r/EthereumClassic/comments/8aswbw/so_not_a_single_word_about_the_bitmain_asics/.
 [Accessed 13 April 2018].
 ```
